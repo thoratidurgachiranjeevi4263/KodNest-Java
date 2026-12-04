@@ -20,5 +20,6 @@ public class MaxandMinArray {
         }
         System.out.println("Maximum element:" + max);
         System.out.println("Minimum element:" + min);
+        sc.close();
     }
 }

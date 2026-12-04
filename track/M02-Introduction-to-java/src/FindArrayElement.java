@@ -30,5 +30,6 @@ public class FindArrayElement {
         int key = sc.nextInt();
         SearchElement s = new SearchElement();
         s.search(a, key);
+        sc.close();
     }
 }

@@ -26,5 +26,6 @@ public class CountDuplicateArray {
         System.out.println("enter target :");
         int target = sc.nextInt();
         f.count(a, target);
+        sc.close();
     }
 }

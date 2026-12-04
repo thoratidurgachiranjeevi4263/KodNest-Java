@@ -25,6 +25,6 @@ public class Array5 {
         for (int i = 0; i < b.length; i++) {
             System.out.print(b[i] + " ");
         }
-
+        sc.close();
     }
 }
